@@ -1,0 +1,12 @@
+# Sanal ortam
+tf_env/
+venv/
+.venv/
+
+# Python önbellek
+__pycache__/
+*.pyc
+
+# Editör
+.vscode/
+.idea/
